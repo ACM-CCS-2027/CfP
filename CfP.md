@@ -15,9 +15,10 @@ Authors of each accepted paper must ensure that at least one author registers fo
 
 All submissions must be received by 11:59 PM AoE (UTC-12) on the day of the corresponding deadline.
 
-### By the abstract submission deadline
+### By the abstract submission deadline (aka registration deaedline)
 
 * All papers must be registered in the respective HotCRP instance with the definitive title, abstract, list of authors (including their affiliations), and track.
+* All authors must provide their ORCIDs through the profile page on HotCRP.
 * Authors must declare their conflicts of interest as described below.
 
 The title, abstract, author list, affiliations, and track will be frozen in HotCRP after this deadline. The title and abstract in the submitted PDF must match those registered in HotCRP. The title and abstract may be adjusted in the camera-ready version upon acceptance; the author list and affiliations cannot be changed. Paper bidding and assignment may start immediately after the abstract submission deadline, and accurate and complete author information is necessary to identify conflicts of interest.
@@ -28,7 +29,7 @@ The title, abstract, author list, affiliations, and track will be frozen in HotC
 * All submissions must be properly anonymized. When referring to their previous work, authors are required to cite their papers in the third person, without identifying themselves. In the unusual case in which a third-person reference is infeasible, authors can blind the reference itself. Anonymity also applies to supplementary material and artifacts.
 * All papers must include an "Open Science" appendix. Papers that raise ethical concerns must also include an "Ethical Considerations" appendix. Both appendices must appear after the main content and bibliography. See the policies below.
 * Authors providing online artifacts must include the anonymous URL in both the paper and HotCRP by the submission deadline. The artifacts themselves may be uploaded within the three-day grace period described below.
-* All authors must provide their ORCIDs through the profile page on HotCRP and acknowledge the submission terms by the submission deadline.
+* All authors must acknowledge the submission terms by the submission deadline.
 * Authors may submit up to a maximum of 7 papers at each cycle.
 
 Papers that do not comply with the submission requirements will be desk-rejected without review. This is a matter of fairness to authors who comply with these requirements. The same 12-page limit applies to accepted papers; a paper that exceeds this limit at submission may require substantial changes to its content if accepted.
