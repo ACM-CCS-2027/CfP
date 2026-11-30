@@ -110,48 +110,16 @@ These principles apply regardless of the tools used. We aim to keep the rules si
 
 The ACM CCS Conference features a multi-track format. Each track operates as a separate mini-conference, with its own Track Chairs and Track Program Committee. The overall process is managed by the Program Chairs. By the abstract submission deadline, authors must select one track, which should be the most relevant to the topic of the paper. We understand that some papers might span multiple topics. In specific cases, PC members might be asked to provide reviews for papers outside their track, in an effort to provide the best possible reviews to the authors. In exceptional cases, the chairs may decide to move a paper to another track.
 
-## Program Co-Chairs
+## Program Co-Chairs ✉ccs27-pc-chairs@acm.org
 
-<!-- TODO: Confirm 2027 Program Co-Chairs and contact address. -->
++ Zhiqiang Lin (The Ohio State University)
++ Lorenzo Cavallaro (UCL & MBZUAI & Bynario)
 
 ## Track Chairs
 
 <!-- TODO: Confirm 2027 tracks, Track Chairs, and contact addresses. -->
 
 <!-- TODO: List Associate Track Chairs who opt to be identified as such; others will be listed as PC members. -->
-
-## Special note for Machine Learning papers submitting to CCS
-
-Machine learning has become pervasive across security and privacy research. To ensure papers are directed to the most appropriate tracks and to clarify what constitutes a good fit for CCS, we provide the following guidelines.
-
-### Categorization of ML-Related Papers
-
-__ML for Security and Privacy Problems:__ If ML is used to solve a security or privacy issue, submit the paper in the track that better aligns with the __primary field of the problem being addressed__, _not_ "Security and Privacy of ML".
-
-_Examples:_
-
-+ [Robust and Reliable Early-Stage Website Fingerprinting Attacks via Spatial-Temporal Distribution Analysis](https://dl.acm.org/doi/pdf/10.1145/3658644.3670272) - uses ML for website fingerprinting, fits the "Privacy and Anonymity" track
-+ [Rules Refine the Riddle: Global Explanation for Deep Learning-Based Anomaly Detection in Security Applications](https://dl.acm.org/doi/pdf/10.1145/3658644.3670375) covers a couple of "ML for security" domains, which can be motivated as a fit for the "Network Security" track
-+ [Exposing Privacy Risks in Anonymizing Clinical Data: Combinatorial Refinement Attacks on k-Anonymity Without Auxiliary Information](https://arxiv.org/abs/2509.03350) focuses on k-anonymity (Privacy and Anonymity Track)
-+ [Analyzing PDFs like Binaries: Adversarially Robust PDF Malware Analysis via Intermediate Representation and Language Model](https://arxiv.org/pdf/2506.17162) is primarily focused on the definition of a more robust malware detection system (Software Security Track)
-+ [Securely Training Decision Trees Efficiently](https://dl.acm.org/doi/pdf/10.1145/3658644.3670268), which is primarily focused on privacy-preserving ML with a heavy cryptographic component (Applied Cryptography)
-
-__Security and Privacy of Machine Learning:__ If your work directly addresses the security or privacy of ML itself, the Security and Privacy of Machine Learning track is the right fit.
-
-Relevant work investigates novel attacks (e.g., data poisoning, backdoors, adversarial examples, prompt injection, model inversion, membership inference) or defenses (e.g., attack detection, secure training methods, post-attack forensics) throughout the ML lifecycle under plausible threat models that could occur in practice, not based on unrealistic assumptions or unlikely scenarios.
-
-All papers submitted to this track must provide a threat model that clearly articulates the (i) envisioned attacker(s), (ii) threat surfaces (e.g., system components including but not limited to the underlying machine learning algorithm), (iii) generality (e.g., demonstrating that the attack is not limited to a specific model but generalizes across model architectures or families.), and (iv) practicality of the attack. If a threat model is not applicable, authors should explain why in the paper.
-
-The paper evaluation needs to be linked to the threat model and scenario motivating the paper. Strong submissions produce generalizable contributions such as frameworks for risk assessment, attack patterns that generalize across models, systematic problem characterizations, or principled defenses with clear justification. Papers that present collections of examples or trial-and-error probes, or approaches lacking methodical rigor, will be considered out of scope.
-
-Purely theoretical ML works without actionable security insights are out of scope, as are papers focusing on generic ML properties (e.g., robustness to natural noise) that lack clear security implications.
-
-_Examples of suitable papers:_
-
-+ "[Beowulf: Mitigating Model Extraction Attacks Via Reshaping Decision Regions](https://dl.acm.org/doi/10.1145/3658644.3670267)" - addresses model extraction attacks with practical defense, fits the "Security and Privacy of Machine Learning" Track
-+ "[Membership Inference Attacks Against In-Context Learning](https://dl.acm.org/doi/10.1145/3658644.3690306)" - focuses on the privacy of LLMs, fits the "Security and Privacy of Machine Learning" Track
-+ "[Membership Inference Attacks as Privacy Tools: Reliability, Disparity and Ensemble](https://arxiv.org/pdf/2506.13972)" focuses primarily on analyzing evaluations of membership inference attacks, and fits the "Security and Privacy of Machine Learning" track.
-+ "[Watch Out! Simple Horizontal Class Backdoor Can Trivially Evade Defense](https://dl.acm.org/doi/10.1145/3658644.3670361)" focuses on the security of ML models, proposing a new type of backdoor with a realistic threat model, which fits the "Security and Privacy of Machine Learning" track
 
 ## Conflicts of Interest
 
@@ -176,14 +144,15 @@ Withdrawal of a paper is prohibited at any point prior to the official notificat
 | Abstract submission deadline | Jan 11, 2027 | Apr 12, 2027 |
 | Full paper submission deadline | Jan 15, 2027 | Apr 19, 2027 |
 | Online artifact deadline | Jan 18, 2027 | Apr 22, 2027 |
-| R0 and R1 rejection notification | TBD | TBD |
+| Notification of early-rejection papers (R0 and R1) | Mar 3, 2027 | Jun 2, 2027 |
 | Author rebuttal period | Mar 15–22, 2027 | Jun 21–28, 2027 |
+| Author rebuttal deadline | Mar 22, 2027 | Jun 28, 2027 |
 | Author notification | Apr 14, 2027 | Jul 14, 2027 |
 | Camera-ready deadline | Jul 5, 2027 | Aug 8, 2027 |
 
-Conference: Oct 11–15, 2027, Atlanta.
+**Conference:** October 11–15, 2027, Atlanta, USA.
 
-<!-- TODO: Confirm conference dates, R1 notification dates, and whether minor revisions remain a separate decision category. -->
+All submission deadlines are at 11:59 PM AoE (UTC-12).
 
 ## Submission Site
 
