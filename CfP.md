@@ -114,8 +114,9 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 
 ## Program Co-Chairs ✉ccs27-pc-chairs@acm.org
 
-+ Zhiqiang Lin (The Ohio State University)
 + Lorenzo Cavallaro (UCL & MBZUAI & Bynario)
++ Zhiqiang Lin (The Ohio State University)
+
 
 ## Track Chairs
 
@@ -124,9 +125,9 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 
 ## Software Security (ccs27-software-track@acm.org)
 
-- Zhiyun Qian (University of California, Riverside, USA)
 - Vasileios P. Kemerlis (Brown University, USA)
 - Michalis Polychronakis (Stony Brook University, USA)
+- Zhiyun Qian (University of California, Riverside, USA)
 
 ## Web & Mobile Security (ccs27-web-track@acm.org)
 
@@ -144,8 +145,8 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 ## Security and Privacy of Machine Learning (ccs27-mlsec-track@acm.org)
 
 - Suman Jana (Columbia University, USA)
-- Shiqing Ma (University of Illinois Urbana-Champaign, USA)
 - Nils Lukas (CISPA Helmholtz Center for Information Security, Germany)
+- Shiqing Ma (University of Illinois Urbana-Champaign, USA)
 - Vera Rimmer (ETH Zurich, Switzerland)
 
 ## Formal Methods and Programming Languages (ccs27-formal-track@acm.org)
@@ -159,9 +160,9 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 
 ## Applied Cryptography (ccs27-crypto-track@acm.org)
 
-- Qiang Tang (The University of Sydney, Australia)
-- Babis Papamanthou (Yale University, USA)
 - Benjamin Dowling (King's College London, UK)
+- Babis Papamanthou (Yale University, USA)
+- Qiang Tang (The University of Sydney, Australia)
 
 ## Blockchain and Distributed Systems (ccs27-distributed-track@acm.org)
 
