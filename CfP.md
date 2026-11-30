@@ -1,4 +1,6 @@
-# Call for Papers
+# Call for Papers (Draft for Community Feedback)
+
+This Call for Papers is being released as a draft to solicit input from the security and privacy research community. We welcome comments, suggestions, and issue reports, which may be submitted through the ACM CCS 2027 GitHub Repository (https://github.com/ACM-CCS-2027/). Feedback will be collected through December 14, 2026, and will be considered before the CFP is finalized.
 
 The 34th ACM Conference on Computer and Communications Security (CCS) seeks submissions presenting novel contributions related to all real-world aspects of computer security and privacy. Theoretical papers must make a convincing case for the relevance of their results to practice. Authors are encouraged to write the abstract and introduction of their paper in a way that makes the results accessible and compelling to a general computer-security researcher. In particular, authors should bear in mind that anyone on the program committee may be asked to review any paper.
 
