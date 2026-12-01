@@ -13,7 +13,8 @@
 %% https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip 
 %%
 
-\documentclass[sigconf]{acmart} %% CCS: DO NOT REMOVE
+\documentclass[sigconf,anonymous]{acmart} %% CCS: DO NOT REMOVE anonymous for review
+%% CCS: Remove anonymous only for the camera-ready version.
 %%
 %% \BibTeX command to typeset BibTeX logo in the docs
 \AtBeginDocument{%
@@ -27,13 +28,12 @@
 %% the commands and values with those provided to you when you
 %% complete the rights form.
 \setcopyright{acmlicensed} %% CCS: DO NOT REMOVE
-\copyrightyear{2018} %% CCS: DO NOT REMOVE
-\acmYear{2018} %% CCS: DO NOT REMOVE
+\copyrightyear{2027} %% CCS: DO NOT REMOVE
+\acmYear{2027} %% CCS: DO NOT REMOVE
 \acmDOI{XXXXXXX.XXXXXXX} %% CCS: DO NOT REMOVE
-\acmConference[Conference acronym 'XX]{Make sure to enter the correct
-  conference title from your rights confirmation email}{June 03--05,
-  2018}{Woodstock, NY}  %% CCS: DO NOT REMOVE
-\acmISBN{978-1-4503-XXXX-X/2018/06}  %% CCS: DO NOT REMOVE
+\acmConference[CCS '27]{Proceedings of the 2027 ACM SIGSAC Conference
+  on Computer and Communications Security}{October 11--15, 2027}{Atlanta, USA}  %% CCS: DO NOT REMOVE
+\acmISBN{978-1-4503-XXXX-X/2027/10}  %% CCS: DO NOT REMOVE
 
 %%
 %% end of the preamble, start of the body of the document source.
@@ -126,7 +126,14 @@
 %% other information printed in the page headers. This command allows
 %% the author to define a more concise list
 %% of authors' names for this purpose.
-\renewcommand{\shortauthors}{Trovato et al.}
+%% CCS: Preserve the original short-author override only in non-anonymous mode.
+%% In anonymous mode, leave the short-author handling to acmart.
+\makeatletter
+\if@ACM@anonymous
+\else
+  \renewcommand{\shortauthors}{Trovato et al.}
+\fi
+\makeatother
 
 %%
 %% The abstract is a short summary of the work to be presented in the
@@ -188,6 +195,8 @@
 %% information and builds the first part of the formatted document.
 \maketitle
 
+%% For figures, provide an accessible description using \Description{...}.
+%% Example: \Description{The components and data flow of the system.}
 \section{Introduction} %% CCS: You MAY change the title and,
                        %% obviously, add text, sections, figures,
                        %% tables, etc. 
@@ -204,7 +213,9 @@
 
 %% CCS: to preserve anonymity, NO acknowledgements to fundings, projects or persons should be used at
 %% submission time
-%% CCS: this section MAY be used to acknowledge the use of AI when used only for minor editorial improvements (e.g., grammar, spelling, or light style polishing) 
+%% CCS: AI-assisted writing does not require disclosure under the draft CFP.
+%% AI use in conducting research that bears directly on its conclusions
+%% must be described in the methods section, including relevant artifacts. 
 % \begin{acks}
 % This paper was edited for grammar using [Tool Name].
 % \end{acks}
@@ -212,6 +223,8 @@
 %%
 %% The next two lines define the bibliography style to be used, and
 %% the bibliography file.
+%% CCS: END OF MAIN CONTENT (12-page limit).
+%% Bibliography and well-marked appendices are excluded from this limit.
 \bibliographystyle{ACM-Reference-Format}
 \bibliography{sample-base}
 
@@ -221,9 +234,19 @@
 \appendix %% CCS: DO NOT REMOVE
 
 \section{Open Science} %% CCS: DO NOT REMOVE
+%% Suggested structure (headings are optional):
+%% \subsection{Artifact Inventory}
+%% Identify the artifacts supporting each core contribution.
+%% \subsection{Artifact Availability}
+%% Give anonymous access URLs and any required credentials.
+%% \subsection{Reproduction Instructions}
+%% Describe dependencies, setup, and how to reproduce key results.
+%% \subsection{Restrictions and Justifications}
+%% Explain any unavailable artifacts and describe available alternatives.
+%% If no artifact is needed to evaluate the core contributions, say so explicitly.
 
 %% CCS: REMOVE the content below and replace it with appropriate content
-Each submitted paper must include an â€œOpen Scienceâ€ appendix that:
+Each submitted paper must include an ``Open Science'' appendix that:
 \begin{itemize}
 \item Enumerates all artifacts needed to evaluate the paper's core contributions (e.g., code, datasets, models, configuration files, scripts, documentation, benchmarks).
 \item Clearly describes how the program committee can access each artifact during double-blind review (including anonymous URLs or credentials, where applicable).
@@ -231,11 +254,11 @@ Each submitted paper must include an â€œOpen Scienceâ€ appendix that:
 \item In case no artifact is needed to evaluate the paper's core contributions, the authors should state it explicitly.
 \end{itemize}
 
-\section{Ethical Considerations} %% CCS: the entire sectin MAY BE REMOVED only if it is
+\section{Ethical Considerations} %% CCS: the entire section MAY BE REMOVED only if it is
                                 %% clear that your
                        %% paper does not raise any ethical
                        %% concerns. In case of doubts, keep the
-                       %% section and explains why your paper  does
+                       %% section and explain why your paper does
                        %% not raise any ethical concerns. 
 
  %% CCS: REMOVE the content below and replace it with appropriate content
