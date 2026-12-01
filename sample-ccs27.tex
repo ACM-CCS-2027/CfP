@@ -126,8 +126,14 @@
 %% other information printed in the page headers. This command allows
 %% the author to define a more concise list
 %% of authors' names for this purpose.
-%% CCS: Do not set shortauthors to identifying names during review.
-% \renewcommand{\shortauthors}{Trovato et al.}
+%% CCS: Preserve the original short-author override only in non-anonymous mode.
+%% In anonymous mode, leave the short-author handling to acmart.
+\makeatletter
+\if@ACM@anonymous
+\else
+  \renewcommand{\shortauthors}{Trovato et al.}
+\fi
+\makeatother
 
 %%
 %% The abstract is a short summary of the work to be presented in the
