@@ -22,7 +22,7 @@ All submissions must be received by 11:59 PM AoE (UTC-12) on the day of the corr
 * All authors must provide their ORCIDs through the profile page on HotCRP.
 * Authors must declare their conflicts of interest as described below.
 
-The title, abstract, author list, affiliations, and track will be frozen in HotCRP after this deadline. The title and abstract in the submitted PDF must match those registered in HotCRP. The title and abstract may be adjusted in the camera-ready version upon acceptance; the author list and affiliations cannot be changed. Paper bidding and assignment may start immediately after the abstract submission deadline, and accurate and complete author information is necessary to identify conflicts of interest.
+The title, abstract, author list, affiliations, and track will be frozen in HotCRP after this deadline. The title and abstract in the submitted PDF must match those registered in HotCRP. The title, abstract, and authors' affiliations may be adjusted in the camera-ready version upon acceptance; the author list cannot be changed. Paper bidding and assignment may start immediately after the abstract submission deadline, and accurate and complete author information is necessary to identify conflicts of interest.
 
 ### By the full paper submission deadline
 
