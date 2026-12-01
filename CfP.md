@@ -146,9 +146,9 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 ## Security and Privacy of Machine Learning (ccs27-mlsec-track@acm.org)
 
 - Suman Jana (Columbia University, USA)
-- Nils Lukas (CISPA Helmholtz Center for Information Security, Germany)
+- Nils Lukas (MBZUAI, UAE)
 - Shiqing Ma (University of Illinois Urbana-Champaign, USA)
-- Vera Rimmer (ETH Zurich, Switzerland)
+- Vera Rimmer (KU Leuven, Belgium)
 
 ## Formal Methods and Programming Languages (ccs27-formal-track@acm.org)
 
