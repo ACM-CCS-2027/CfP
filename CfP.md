@@ -147,7 +147,7 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 
 - Suman Jana (Columbia University, USA)
 - Nils Lukas (MBZUAI, UAE)
-- Shiqing Ma (University of Illinois Urbana-Champaign, USA)
+- Shiqing Ma (University of Massachusetts Amherst, USA)
 - Vera Rimmer (KU Leuven, Belgium)
 
 ## Formal Methods and Programming Languages (ccs27-formal-track@acm.org)
