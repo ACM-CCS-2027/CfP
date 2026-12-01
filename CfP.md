@@ -15,7 +15,7 @@ Authors of each accepted paper must ensure that at least one author registers fo
 
 All submissions must be received by 11:59 PM AoE (UTC-12) on the day of the corresponding deadline.
 
-### By the abstract submission deadline (aka registration deaedline)
+### By the abstract submission deadline (aka registration deadline)
 
 * All papers must be registered in the respective HotCRP instance with the definitive title, abstract, list of authors (including their affiliations), and track.
 * All authors must provide their ORCIDs through the profile page on HotCRP.
