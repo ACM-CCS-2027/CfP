@@ -9,6 +9,7 @@ CCS has two review cycles in 2027. For each submission, one of the following dec
 + __Accept__: Papers in this category will be accepted for publication in the proceedings and presentation at the conference, possibly after making minor changes with the oversight of a shepherd.
 + __Minor revision__: Papers in this category are considered to be promising but need some minor additional work (e.g., minor experiments, proofs to minor lemmas). Authors will be given the opportunity to revise such papers for inclusion in the same cycle, in which case they should clearly explain in a separate note how the revisions address the comments of the reviewers. The revised paper will then be re-evaluated, and either accepted or rejected.
 + __Reject__: Papers in this category are declined for inclusion in the conference. Papers rejected from the first review cycle may not be submitted again (even in revised form) to the second review cycle.
+
 Authors of each accepted paper must ensure that at least one author registers for the conference, and that their paper is presented in-person at the conference.
 
 ## Submission Policies and Instructions
