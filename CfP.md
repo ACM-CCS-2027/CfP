@@ -131,7 +131,7 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 - Michalis Polychronakis (Stony Brook University, USA)
 - Zhiyun Qian (University of California, Riverside, USA)
 
-## Web and Mobile Security (ccs27-web-track@acm.org)
+## Web Security (ccs27-web-track@acm.org)
 
 - Alexandros Kapravelos (North Carolina State University, USA)
 
