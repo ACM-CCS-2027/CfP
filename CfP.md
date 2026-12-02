@@ -131,7 +131,7 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 - Michalis Polychronakis (Stony Brook University, USA)
 - Zhiyun Qian (University of California, Riverside, USA)
 
-## Web & Mobile Security (ccs27-web-track@acm.org)
+## Web and Mobile Security (ccs27-web-track@acm.org)
 
 - Alexandros Kapravelos (North Carolina State University, USA)
 
@@ -155,7 +155,7 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 
 - Deian Stefan (University of California San Diego, USA)
 
-## Hardware, and Cyber-Physical Systems (ccs27-hardware-track@acm.org)
+## Hardware and Cyber-Physical Systems (ccs27-hardware-track@acm.org)
 
 - Alvaro Cardenas (University of California, Santa Cruz, USA)
 - Daniel Genkin (Georgia Institute of Technology, USA)
@@ -217,7 +217,7 @@ All submission deadlines are at 11:59 PM AoE (UTC-12).
 **Please Note:** The official publication date is the first day of the conference. The official publication date affects the deadline for any patent filings related to published work.
 
 
-## Community Standards & Anti-Harassment
+## Community Standards and Anti-Harassment
 
 ACM CCS is committed to promoting diversity and inclusion in our community. If you have suggestions, concerns, or complaints related to biases or sexual harassment, we encourage you to reach out to the Program Chairs. We are committed to protecting the anonymity of such reports and helping to address your concerns. We value your feedback and ideas to help us all build a healthier and more welcoming community.
 
