@@ -191,7 +191,9 @@ All SIGSAC sponsored conferences and workshops are required to follow ACM polici
 
 ## Withdrawal Policy
 
-Withdrawal of a paper is prohibited at any point prior to the official notification of the final decision (acceptance or rejection) being sent to the authors. By submitting a full paper (beyond the abstract-only stage), authors commit to seeing the submission for that cycle through the full review process; submitting only an abstract does not constitute a submission for this purpose.
+Withdrawal of a paper prior to the official notification of the final decision (acceptance or rejection) is permitted only in exceptional circumstances and subject to approval by the Program Chairs. By submitting a full paper (beyond the abstract-only stage), authors commit to seeing the submission for that cycle through the full review process; submitting only an abstract does not constitute a submission for this purpose.
+
+Exceptional circumstances may include the discovery of material scientific errors, research ethics concerns, legal restrictions, or authorship disputes. Authors requesting a withdrawal must provide a documented justification to the Program Chairs.
  
 ## Important Dates
 
