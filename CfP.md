@@ -163,7 +163,7 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 ## Applied Cryptography (ccs27-crypto-track@acm.org)
 
 - Benjamin Dowling (King's College London, UK)
-- Babis Papamanthou (Yale University, USA)
+- Charalampos Papamanthou (Yale University, USA)
 - Qiang Tang (The University of Sydney, Australia)
 
 ## Blockchain and Distributed Systems (ccs27-distributed-track@acm.org)
