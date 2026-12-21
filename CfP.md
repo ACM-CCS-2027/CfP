@@ -33,7 +33,7 @@ The title, abstract, author list, affiliations, and track will be frozen in HotC
 * All authors must acknowledge the submission terms by the submission deadline.
 * Authors may submit up to a maximum of 7 papers at each cycle.
 
-Papers that do not comply with the submission requirements will be desk-rejected without review. This is a matter of fairness to authors who comply with these requirements. The same 12-page limit applies to accepted papers; a paper that exceeds this limit at submission may require substantial changes to its content if accepted.
+Papers that do not comply with the submission requirements will be desk-rejected without review. This is a matter of fairness to authors who comply with these requirements. The final version of accepted papers must not exceed 15 pages in total, including the bibliography and appendices.
 
 ## Paper Submission Information
 
