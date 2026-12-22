@@ -195,8 +195,19 @@
 %% information and builds the first part of the formatted document.
 \maketitle
 
-%% For figures, provide an accessible description using \Description{...}.
-%% Example: \Description{The components and data flow of the system.}
+%% CCS: Provide accessible figure descriptions using \Description.
+%% Descriptions should convey relevant visual information rather
+%% than simply repeat the caption.
+%
+% \begin{figure}[t]
+%   \centering
+%   \includegraphics[width=\columnwidth]{example-image}
+%   \caption{Overview of the proposed system.}
+%   \Description{The client sends a request to the gateway,
+%   which validates it before forwarding it to the server.}
+%   \label{fig:overview}
+% \end{figure}
+
 \section{Introduction} %% CCS: You MAY change the title and,
                        %% obviously, add text, sections, figures,
                        %% tables, etc. 
@@ -213,9 +224,15 @@
 
 %% CCS: to preserve anonymity, NO acknowledgements to fundings, projects or persons should be used at
 %% submission time
-%% CCS: AI-assisted writing does not require disclosure under the draft CFP.
+
+%% CCS: AI-assisted writing does not require disclosure.
+%% Authors may voluntarily acknowledge such use.
+%%
 %% AI use in conducting research that bears directly on its conclusions
-%% must be described in the methods section, including relevant artifacts. 
+%% must be disclosed and described as part of the research methodology.
+%% Relevant artifacts must be addressed in the Open Science appendix.
+%%
+%% Example of an optional acknowledgment for the camera-ready version:
 % \begin{acks}
 % This paper was edited for grammar using [Tool Name].
 % \end{acks}
@@ -234,16 +251,26 @@
 \appendix %% CCS: DO NOT REMOVE
 
 \section{Open Science} %% CCS: DO NOT REMOVE
-%% Suggested structure (headings are optional):
-%% \subsection{Artifact Inventory}
-%% Identify the artifacts supporting each core contribution.
-%% \subsection{Artifact Availability}
-%% Give anonymous access URLs and any required credentials.
-%% \subsection{Reproduction Instructions}
-%% Describe dependencies, setup, and how to reproduce key results.
-%% \subsection{Restrictions and Justifications}
-%% Explain any unavailable artifacts and describe available alternatives.
-%% If no artifact is needed to evaluate the core contributions, say so explicitly.
+%% CCS: Illustrative structure (headings are optional).
+%
+% \subsection{Artifact Inventory}
+% Our artifacts include the implementation, evaluation scripts,
+% datasets, and configuration files supporting our contributions.
+%
+% \subsection{Artifact Availability}
+% The artifacts are available at \url{<anonymous URL>}.
+% Any required access credentials are provided here.
+%
+% \subsection{Reproduction Instructions}
+% The repository documents dependencies, setup, and the steps
+% required to reproduce the main experimental results.
+%
+% \subsection{Restrictions and Justifications}
+% Artifact X cannot be shared because of [reason].
+% An alternative is provided to support evaluation.
+%
+%% If no artifact is needed to evaluate the core contributions,
+%% say so explicitly.
 
 %% CCS: REMOVE the content below and replace it with appropriate content
 Each submitted paper must include an ``Open Science'' appendix that:
