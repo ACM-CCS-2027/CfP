@@ -96,19 +96,23 @@ Authors of accepted papers (including shepherd-approved and minor-revision paper
 
 A separate call for artifacts will be issued after paper acceptance, detailing submission instructions, evaluation criteria, and timelines. Artifacts that successfully pass AE may receive a corresponding recognition (e.g., badges) in the conference proceedings and on the paper’s web page.
 
-
 ## Policy on the Use of Generative AI and LLMs
 
-ACM CCS follows the [ACM Policy on Authorship](https://www.acm.org/publications/policies/new-acm-policy-on-authorship) and the [ACM Peer Review Policy](https://www.acm.org/publications/policies/peer-review) (see also the [Peer Review FAQ](https://www.acm.org/publications/policies/peer-review-faq)).
+ACM CCS follows the [ACM Policy on Authorship](https://www.acm.org/publications/policies/new-acm-policy-on-authorship) and the [ACM Peer Review Policy](https://www.acm.org/publications/policies/peer-review) (see also the [Peer Review FAQ](https://www.acm.org/publications/policies/peer-review-faq)), with additional safeguards for authors' and reviewers' use of AI as described below.
 
 Under the ACM Policy on Authorship, the use of AI to assist with writing a paper does not require disclosure. Where AI is used in conducting research in ways that bear directly on its conclusions, authors must describe those uses in detail in the methods section, including the use of AI in producing relevant artifacts. AI tools cannot be listed as authors.
 
 We emphasize two principles that apply throughout the submission and review process:
 
-* __Confidentiality.__ Submissions are entrusted to reviewers solely for evaluation. Reviewers must not disclose manuscripts, artifacts, author information, or confidential review material to unauthorized parties, including services that may retain or use such material for their own purposes. Any use of tools must comply with ACM's confidentiality requirements.
-* __Accountability.__ Authors are responsible for the accuracy, originality, and integrity of all content in their submissions. Reviewers are responsible for the accuracy, quality, and fairness of their reviews and must exercise their own academic judgment. Papers that fall below the quality bar for CCS will be rejected. Papers containing fabricated references, data, or results may be desk-rejected, and suspected misconduct may be referred to ACM under its publications policies. PC members who fail to provide reviews of adequate quality or breach confidentiality may be removed from the PC.
+* **Confidentiality**. Submissions are entrusted to reviewers solely for evaluation. Reviewers must not disclose manuscripts, artifacts, author information, or confidential review material to unauthorized parties. Reviewers must not provide submitted material, in whole or in part, to generative AI or LLM systems, regardless of deployment, data retention, training practices, or confidentiality guarantees. Reviewers may use AI solely to revise the prose of their own reviews (e.g., grammar, spelling, clarity, and readability), provided all potentially identifying and confidential information is removed beforehand. Authors can already seek AI-generated feedback on their own work, subject to applicable obligations. The purpose of peer review is to provide independent scientific assessment by qualified human reviewers, not to duplicate feedback authors can obtain from AI tools.
 
-These principles apply regardless of the tools used. We aim to keep the rules simple so that authors and reviewers can focus on the scientific work and its evaluation.
+* **Accountability**. Authors are responsible for the accuracy, originality, and integrity of all content in their submissions. Reviewers must carefully read submissions, personally evaluate them, be the sole authors of their reviews, and take responsibility for their accuracy, quality, and fairness. AI must not be used to conduct scientific assessments, draft reviews, or introduce substantive content into reviewer-written reports.
+
+Papers that clearly fall below the quality bar for CCS at submission time will be rejected in accordance with the R0 triaging process described in this CfP. Papers containing fabricated references, data, or results may be desk-rejected, and suspected misconduct may be referred to ACM under its publications policies.
+
+CCS will make every effort to ensure that authors receive high-quality reviews. Associate Track Chairs will assess reviews for quality, engage reviewers to address deficiencies, and solicit additional or replacement reviews where necessary. Reviews of inadequate quality may be disregarded, and PC members who fail to provide adequate reviews or breach confidentiality may be removed from the PC.
+
+These principles apply regardless of the tools used. We aim to keep the rules simple so that authors and reviewers can focus on the scientific work and its evaluation, while preserving the community's trust in the reviewing process.
 
 ## Conference Tracks
 
