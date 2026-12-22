@@ -19,7 +19,7 @@ All submissions must be received by 11:59 PM AoE (UTC-12) on the day of the corr
 ### By the abstract submission deadline (aka registration deadline)
 
 * All papers must be registered in the respective HotCRP instance with the definitive title, abstract, list of authors (including their affiliations), and track.
-* All authors must provide their ORCIDs through the profile page on HotCRP.
+* All authors must provide their ORCID IDs through the profile page on HotCRP. ([Obtain an ORCID ID](https://orcid.org/register), if needed.)
 * Authors must declare their conflicts of interest as described below.
 
 The title, abstract, author list, affiliations, and track will be frozen in HotCRP after this deadline. The title and abstract in the submitted PDF must match those registered in HotCRP. The title, abstract, and authors' affiliations may be adjusted in the camera-ready version upon acceptance; the author list cannot be changed. Paper bidding and assignment may start immediately after the abstract submission deadline, and accurate and complete author information is necessary to identify conflicts of interest.
@@ -233,7 +233,7 @@ We encourage the authors to be mindful of not using language or examples that fu
 
 By submitting your article to an ACM Publication, you are hereby acknowledging that you and your co-authors are subject to all [ACM Publications Policies](https://www.acm.org/publications/policies), including [ACM's new Publications Policy on Research Involving Human Participants and Subjects](https://www.acm.org/publications/policies/research-involving-human-participants-and-subjects). Alleged violations of this policy or any ACM Publications Policy will be investigated by ACM and may result in a full retraction of your paper, in addition to other potential penalties, as per ACM Publications Policy.
 
-Please ensure that you and your co-authors [obtain an ORCID ID](https://orcid.org/register), so you can complete the publishing process for your accepted paper. ACM has been involved in ORCID from the start and we have recently made a [commitment to collect ORCID IDs from all of our published authors](https://authors.acm.org/author-resources/orcid-faqs). We are committed to improve author discoverability, ensure proper attribution and contribute to ongoing community efforts around name normalization; your ORCID ID will help in these efforts.
+All papers must have an ORCID IDs of all the co-authors and this must be present at submission time as outlined earlier (for CoI checks) and so you can complete the publishing process for your accepted paper as well. ACM has been involved in ORCID from the start and we have recently made a [commitment to collect ORCID IDs from all of our published authors](https://authors.acm.org/author-resources/orcid-faqs). We are committed to improve author discoverability, ensure proper attribution and contribute to ongoing community efforts around name normalization; your ORCID ID will help in these efforts.
 
 ## ACM Open Access
 
