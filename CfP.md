@@ -123,11 +123,7 @@ The ACM CCS Conference features a multi-track format. Each track operates as a s
 + Lorenzo Cavallaro (UCL & MBZUAI & Bynario)
 + Zhiqiang Lin (The Ohio State University)
 
-
 ## Track Chairs
-
-<!-- TODO: Confirm 2027 tracks, Track Chairs, and contact addresses. -->
-
 
 ## Software Security (ccs27-software-track@acm.org)
 
