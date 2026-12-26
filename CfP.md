@@ -118,7 +118,7 @@ These principles apply regardless of the tools used. We aim to keep the rules si
 
 The ACM CCS Conference features a multi-track format. Each track operates as a separate mini-conference, with its own Track Chairs and Track Program Committee. The overall process is managed by the Program Chairs. By the abstract submission deadline, authors must select one track, which should be the most relevant to the topic of the paper. We understand that some papers might span multiple topics. In specific cases, PC members might be asked to provide reviews for papers outside their track, in an effort to provide the best possible reviews to the authors. In exceptional cases, the chairs may decide to move a paper to another track.
 
-## Program Co-Chairs ✉ccs27-pc-chairs@acm.org
+## Program Co-Chairs (ccs27-pc-chairs@acm.org)
 
 + Lorenzo Cavallaro (UCL & MBZUAI & Bynario)
 + Zhiqiang Lin (The Ohio State University)
